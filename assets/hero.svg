@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 486" width="880" height="486" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Du’An Lightfoot. AI agents in production.</title>
+  <desc id="hero-desc">An agent trace. The agent is asked who Du’An Lightfoot is. It calls six tools and answers: I build AI agents in the open and show you how to run them yourself.</desc>
+
+  <!--
+    Plays once, then holds. No scripts, no external fonts, no external images,
+    so it renders inside a GitHub README.
+
+    Mono text is 9px per character. Every mono line sets
+    textLength = characters x 9, so the columns line up in any monospace font.
+
+    scripts/update.py rewrites the two lines with ids latest-post and latest-video.
+    Nothing rewrites the visitor.detect() line. The reader's browser fills it in.
+  -->
+
+  <style>
+    .sans { font-family: Montserrat, Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+    .fg { fill: #FAFAFA; }
+    .body { fill: #D4D4D4; }
+    .muted { fill: #9CA3AF; }
+    .red { fill: #EF4444; }
+    .line { fill: none; stroke: #EF4444; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    @keyframes in { from { opacity: 0; } }
+    @keyframes hide { to { opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulse { 50% { opacity: .25; } }
+    @keyframes busy {
+      0% { opacity: 0; transform: rotate(0deg); }
+      15%, 85% { opacity: 1; }
+      100% { opacity: 0; transform: rotate(320deg); }
+    }
+    @keyframes type-command { to { transform: translateX(324px); } }
+    @keyframes type-answer { to { transform: translateX(612px); } }
+
+    /* A cover slides off each typed line one character at a time. The cursor rides its left edge. */
+    .cover { fill: #0A0A0A; }
+    .type-command { animation: type-command 1.5s steps(36) .5s both; }
+    .type-answer { animation: type-answer 2.0s steps(68) 6.8s both; }
+    .type-command .cursor { animation: hide .01s 2.3s both; }
+    .type-answer .cursor { animation: in .01s 6.6s both, blink 1.1s steps(1) 8.9s infinite; }
+    .answer-mark { animation: in .2s ease-out 6.6s both; }
+
+    /* Each tool call: name and spinner at --t, check and result .4s later. */
+    .row .name { animation: in .15s ease-out var(--t) both; }
+    .row .spin { opacity: 0; transform-box: fill-box; transform-origin: center; animation: busy .4s linear var(--t) both; }
+    .row .done { animation: in .2s ease-out calc(var(--t) + .4s) both; }
+    .live circle, .live-dot { animation: pulse 1.8s ease-in-out infinite; }
+
+    /* After the trace finishes the card keeps working: the glow breathes, a few grid
+       lights blink, and the checks re-run top to bottom every 9 seconds. */
+    @keyframes breathe { 50% { opacity: .5; } }
+    @keyframes signal { 0%, 45%, 100% { opacity: 0; } 8%, 22% { opacity: 1; } }
+    @keyframes recheck { 0%, 5%, 100% { stroke: #EF4444; } 2% { stroke: #FAFAFA; } }
+    .glow { animation: breathe 7s ease-in-out infinite; }
+    .signal circle { fill: #EF4444; opacity: 0; animation: signal 6s ease-in-out var(--d) infinite; }
+    .done > .line { animation: recheck 9s linear calc(9s + var(--t)) infinite; }
+
+    /* The first tool call reads your screen. An SVG shown as an image cannot run scripts,
+       but its CSS can still ask the browser if you use dark mode. Both answers are in the
+       file, and this rule shows the one that is true for you. The wide and narrow layouts
+       below supply the other half: big screen or small screen.
+       (A touch-or-mouse question does not work here. Chrome ignores it inside an image.) */
+    .if-dark { display: none; }
+    @media (prefers-color-scheme: dark) {
+      .if-dark { display: inline; }
+      .if-light { display: none; }
+    }
+
+    /* Two layouts in one file. Media queries in an SVG image measure the image, not the page.
+       On a phone the banner renders about 350px wide, so it swaps to bigger type and fewer lines. */
+    .narrow { display: none; }
+    .big { font-size: 28px; }
+    @media (max-width: 600px) {
+      .wide { display: none; }
+      .narrow { display: inline; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .cover, .cursor { display: none; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="panel"><rect x="1" y="1" width="878" height="484" rx="13"/></clipPath>
+    <clipPath id="top"><rect x="1" y="1" width="878" height="150"/></clipPath>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#3A3A3A"/></pattern>
+    <radialGradient id="fade" cx="820" cy="10" r="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dot-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="160"><rect width="880" height="160" fill="url(#fade)"/></mask>
+    <radialGradient id="glow" cx="850" cy="-30" r="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EF4444" stop-opacity=".34"/><stop offset="1" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x=".5" y=".5" width="879" height="485" rx="13.5" fill="#0A0A0A" stroke="#2A2A2A"/>
+
+  <g clip-path="url(#panel)">
+    <g clip-path="url(#top)">
+      <rect width="880" height="160" fill="url(#dots)" mask="url(#dot-mask)"/>
+      <rect class="glow" width="880" height="160" fill="url(#glow)"/>
+      <g class="signal"><circle cx="812" cy="20" r="1.9" style="--d:0.0s"/><circle cx="722" cy="74" r="1.9" style="--d:1.3s"/><circle cx="776" cy="92" r="1.9" style="--d:3.1s"/><circle cx="830" cy="110" r="1.9" style="--d:2.2s"/><circle cx="668" cy="110" r="1.9" style="--d:4.4s"/><circle cx="740" cy="128" r="1.9" style="--d:0.8s"/><circle cx="848" cy="74" r="1.9" style="--d:5.0s"/></g>
+    </g>
+
+    <g class="wide">
+    <!-- Header: the site mark, the site, the tagline -->
+    <g transform="translate(32 27) scale(.0508)">
+      <rect width="512" height="512" rx="96" fill="#EF4444"/>
+      <path d="M132 150l128 106-128 106" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="284" y="332" width="120" height="44" rx="10" fill="#fff"/>
+    </g>
+    <text class="mono muted" x="70" y="45" style="font-size:13px">duanlightfoot.com</text>
+    <text class="sans red" x="848" y="45" text-anchor="end" font-size="12" font-weight="700" letter-spacing="2.4">AI AGENTS IN PRODUCTION</text>
+
+    <text class="sans fg" x="30" y="118" font-size="54" font-weight="800" letter-spacing="-1.4">Du’An Lightfoot</text>
+    <path d="M32 150.5H848" stroke="#2A2A2A"/>
+
+    <!-- The question -->
+    <path class="line" d="M35 178l6 5-6 5"/>
+    <text class="mono fg" x="58" y="188" textLength="324">agent.run(<tspan class="body">"who is Du'An Lightfoot?"</tspan>)</text>
+    <g class="type-command">
+      <rect class="cover" x="58" y="171" width="336" height="24"/>
+      <rect class="cursor fg" x="58" y="174" width="9" height="18"/>
+    </g>
+
+    <g class="row" style="--t:2.4s">
+      <circle class="spin" cx="40" cy="223" r="5" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-dasharray="20 12" stroke-linecap="round"/>
+      <text class="mono muted name" x="58" y="228" textLength="144">visitor.detect()</text>
+      <g class="done">
+        <path class="line" d="M35 223l3.5 3.5 6.5-7.5"/>
+        <text class="mono fg  if-light" x="229" y="228" textLength="198">big screen, light mode</text><text class="mono fg  if-dark" x="229" y="228" textLength="189">big screen, dark mode</text>
+        <g class="live"><circle class="red" cx="810" cy="223" r="3.5"/><text class="sans muted" x="820" y="227" font-size="12">you</text></g>
+      </g>
+    </g>
+
+    <g class="row" style="--t:2.9s">
+      <circle class="spin" cx="40" cy="253" r="5" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-dasharray="20 12" stroke-linecap="round"/>
+      <text class="mono muted name" x="58" y="258" textLength="108">about.read()</text>
+      <g class="done">
+        <path class="line" d="M35 253l3.5 3.5 6.5-7.5"/>
+        <text class="mono fg" x="229" y="258" textLength="315">Senior Developer Advocate at Akamai</text>
+      </g>
+    </g>
+
+    <g class="row" style="--t:3.4s">
+      <circle class="spin" cx="40" cy="283" r="5" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-dasharray="20 12" stroke-linecap="round"/>
+      <text class="mono muted name" x="58" y="288" textLength="135">projects.list()</text>
+      <g class="done">
+        <path class="line" d="M35 283l3.5 3.5 6.5-7.5"/>
+        <text class="mono fg" x="229" y="288" textLength="306">Open source agents and MCP servers</text>
+      </g>
+    </g>
+
+    <g class="row" style="--t:3.9s">
+      <circle class="spin" cx="40" cy="313" r="5" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-dasharray="20 12" stroke-linecap="round"/>
+      <text class="mono muted name" x="58" y="318" textLength="135">youtube.stats()</text>
+      <g class="done">
+        <path class="line" d="M35 313l3.5 3.5 6.5-7.5"/>
+        <text class="mono fg" x="229" y="318" textLength="252">50,000+ engineers on YouTube</text>
+      </g>
+    </g>
+
+    <g class="row" style="--t:4.4s">
+      <circle class="spin" cx="40" cy="343" r="5" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-dasharray="20 12" stroke-linecap="round"/>
+      <text class="mono muted name" x="58" y="348" textLength="108">talks.list()</text>
+      <g class="done">
+        <path class="line" d="M35 343l3.5 3.5 6.5-7.5"/>
+        <text class="mono fg" x="229" y="348" textLength="351">AWS re:Invent, AI Engineer World’s Fair</text>
+      </g>
+    </g>
+
+    <g class="row" style="--t:4.9s">
+      <circle class="spin" cx="40" cy="373" r="5" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-dasharray="20 12" stroke-linecap="round"/>
+      <text class="mono muted name" x="58" y="378" textLength="117">blog.latest()</text>
+      <g class="done">
+        <path class="line" d="M35 373l3.5 3.5 6.5-7.5"/>
+        <text id="latest-post" class="mono fg" x="229" y="378" textLength="441">Fable Plans, Opus Builds: My Claude Code Workflow</text>
+        <g class="live"><circle class="red" cx="810" cy="373" r="3.5"/><text class="sans muted" x="820" y="377" font-size="12">live</text></g>
+      </g>
+    </g>
+
+    <g class="row" style="--t:5.4s">
+      <circle class="spin" cx="40" cy="403" r="5" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-dasharray="20 12" stroke-linecap="round"/>
+      <text class="mono muted name" x="58" y="408" textLength="144">youtube.latest()</text>
+      <g class="done">
+        <path class="line" d="M35 403l3.5 3.5 6.5-7.5"/>
+        <text id="latest-video" class="mono fg" x="229" y="408" textLength="297">There are some things AI can’t do</text>
+        <g class="live"><circle class="red" cx="810" cy="403" r="3.5"/><text class="sans muted" x="820" y="407" font-size="12">live</text></g>
+      </g>
+    </g>
+
+    <!-- The answer -->
+    <path class="line answer-mark" d="M34 449h11m-4.5-4.5l4.5 4.5-4.5 4.5"/>
+    <text class="mono fg" x="58" y="454" textLength="612">I build AI agents in the open and show you how to run them yourself.</text>
+    <g class="type-answer">
+      <rect class="cover" x="58" y="437" width="624" height="24"/>
+      <rect class="cursor fg" x="58" y="440" width="9" height="18"/>
+    </g>
+    </g>
+
+    <!-- Phone layout: same card, bigger type. The first line says what it sees, then four facts and the site. -->
+    <g class="narrow">
+      <g transform="translate(32 28) scale(.0898)">
+        <rect width="512" height="512" rx="96" fill="#EF4444"/>
+        <path d="M132 150l128 106-128 106" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="284" y="332" width="120" height="44" rx="10" fill="#fff"/>
+      </g>
+      <text class="sans red" x="96" y="60" font-size="25" font-weight="700" letter-spacing="4.5">AI AGENTS IN PRODUCTION</text>
+      <text class="sans fg" x="28" y="154" font-size="84" font-weight="800" letter-spacing="-2.2">Du’An Lightfoot</text>
+      <path d="M32 184H848" stroke="#2A2A2A" stroke-width="2"/>
+      <g class="row" style="--t:0.10s"><g class="done">
+        <circle class="red live-dot" cx="45" cy="224" r="7"/>
+        <text class="mono fg big if-light" x="76" y="234" textLength="487">You: small screen, light mode</text><text class="mono fg big if-dark" x="76" y="234" textLength="470">You: small screen, dark mode</text>
+      </g></g>
+      <g class="row" style="--t:0.45s"><g class="done">
+        <path class="line" stroke-width="3.6" d="M35 268l7 7 13-15"/>
+        <text class="mono big fg" x="76" y="278" textLength="588">Senior Developer Advocate at Akamai</text>
+      </g></g>
+      <g class="row" style="--t:0.80s"><g class="done">
+        <path class="line" stroke-width="3.6" d="M35 312l7 7 13-15"/>
+        <text class="mono big fg" x="76" y="322" textLength="571">Open source agents and MCP servers</text>
+      </g></g>
+      <g class="row" style="--t:1.15s"><g class="done">
+        <path class="line" stroke-width="3.6" d="M35 356l7 7 13-15"/>
+        <text class="mono big fg" x="76" y="366" textLength="470">50,000+ engineers on YouTube</text>
+      </g></g>
+      <g class="row" style="--t:1.50s"><g class="done">
+        <path class="line" stroke-width="3.6" d="M35 400l7 7 13-15"/>
+        <text class="mono big fg" x="76" y="410" textLength="655">AWS re:Invent, AI Engineer World’s Fair</text>
+      </g></g>
+      <g class="row" style="--t:1.95s"><g class="done">
+        <path class="line" stroke-width="3.6" d="M33 448h22m-9-9l9 9-9 9"/>
+        <text class="mono big fg" x="76" y="458" textLength="286">duanlightfoot.com</text>
+      </g></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 46" width="880" height="46" role="img" aria-labelledby="stages-title">
+  <title id="stages-title">Talks at AWS re:Invent, AI Engineer World’s Fair, WeAreDevelopers World Congress, NANOG, AutoCon, RenderATL, DevOpsDays Kansas City, AGNTCon + MCPCon, DeveloperWeek New York, KubeCrash.</title>
+
+  <!-- The list is drawn twice. The track slides left by exactly one copy, then repeats, so there is no seam.
+       Mono text with a fixed textLength keeps that distance exact in any font. -->
+
+  <style>
+    text { font-family: "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #FAFAFA; }
+    circle { fill: #EF4444; }
+    .label { fill: #9CA3AF; font-size: 11px; letter-spacing: 2.2px; }
+
+    @keyframes slide-wide { to { transform: translateX(-1853px); } }
+    @keyframes slide-narrow { to { transform: translateX(-3626px); } }
+    .track.wide { animation: slide-wide 49s linear infinite; }
+    .track.narrow { animation: slide-narrow 43s linear infinite; }
+
+    .narrow { display: none; }
+    @media (max-width: 600px) {
+      .wide { display: none; }
+      .narrow { display: inline; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="edges-wide" gradientUnits="userSpaceOnUse" x1="118" x2="872">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".06" stop-color="#fff"/>
+      <stop offset=".94" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="window-wide" maskUnits="userSpaceOnUse" x="118" y="0" width="754" height="46"><rect x="118" width="754" height="46" fill="url(#edges-wide)"/></mask>
+    <linearGradient id="edges-narrow" gradientUnits="userSpaceOnUse" x1="8" x2="872">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".08" stop-color="#fff"/>
+      <stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="window-narrow" maskUnits="userSpaceOnUse" x="8" y="0" width="864" height="46"><rect x="8" width="864" height="46" fill="url(#edges-narrow)"/></mask>
+  </defs>
+
+  <rect x=".5" y=".5" width="879" height="45" rx="10" fill="#0A0A0A" stroke="#2A2A2A"/>
+
+  <g class="wide">
+    <text class="label" x="24" y="27">TALKS AT</text>
+    <g mask="url(#window-wide)"><g transform="translate(150 0)"><g class="track wide"><text x="0" y="28" font-size="15" textLength="117">AWS re:Invent</text><circle cx="139" cy="23" r="2.5"/><text x="161" y="28" font-size="15" textLength="216">AI Engineer World’s Fair</text><circle cx="399" cy="23" r="2.5"/><text x="421" y="28" font-size="15" textLength="270">WeAreDevelopers World Congress</text><circle cx="713" cy="23" r="2.5"/><text x="735" y="28" font-size="15" textLength="45">NANOG</text><circle cx="802" cy="23" r="2.5"/><text x="824" y="28" font-size="15" textLength="63">AutoCon</text><circle cx="909" cy="23" r="2.5"/><text x="931" y="28" font-size="15" textLength="81">RenderATL</text><circle cx="1034" cy="23" r="2.5"/><text x="1056" y="28" font-size="15" textLength="198">DevOpsDays Kansas City</text><circle cx="1276" cy="23" r="2.5"/><text x="1298" y="28" font-size="15" textLength="144">AGNTCon + MCPCon</text><circle cx="1464" cy="23" r="2.5"/><text x="1486" y="28" font-size="15" textLength="198">DeveloperWeek New York</text><circle cx="1706" cy="23" r="2.5"/><text x="1728" y="28" font-size="15" textLength="81">KubeCrash</text><circle cx="1831" cy="23" r="2.5"/><text x="1853" y="28" font-size="15" textLength="117">AWS re:Invent</text><circle cx="1992" cy="23" r="2.5"/><text x="2014" y="28" font-size="15" textLength="216">AI Engineer World’s Fair</text><circle cx="2252" cy="23" r="2.5"/><text x="2274" y="28" font-size="15" textLength="270">WeAreDevelopers World Congress</text><circle cx="2566" cy="23" r="2.5"/><text x="2588" y="28" font-size="15" textLength="45">NANOG</text><circle cx="2655" cy="23" r="2.5"/><text x="2677" y="28" font-size="15" textLength="63">AutoCon</text><circle cx="2762" cy="23" r="2.5"/><text x="2784" y="28" font-size="15" textLength="81">RenderATL</text><circle cx="2887" cy="23" r="2.5"/><text x="2909" y="28" font-size="15" textLength="198">DevOpsDays Kansas City</text><circle cx="3129" cy="23" r="2.5"/><text x="3151" y="28" font-size="15" textLength="144">AGNTCon + MCPCon</text><circle cx="3317" cy="23" r="2.5"/><text x="3339" y="28" font-size="15" textLength="198">DeveloperWeek New York</text><circle cx="3559" cy="23" r="2.5"/><text x="3581" y="28" font-size="15" textLength="81">KubeCrash</text><circle cx="3684" cy="23" r="2.5"/></g></g></g>
+  </g>
+  <g class="narrow" mask="url(#window-narrow)"><g transform="translate(40 0)"><g class="track narrow"><text x="0" y="34" font-size="30" textLength="234">AWS re:Invent</text><circle cx="274" cy="24" r="5"/><text x="314" y="34" font-size="30" textLength="432">AI Engineer World’s Fair</text><circle cx="786" cy="24" r="5"/><text x="826" y="34" font-size="30" textLength="540">WeAreDevelopers World Congress</text><circle cx="1406" cy="24" r="5"/><text x="1446" y="34" font-size="30" textLength="90">NANOG</text><circle cx="1576" cy="24" r="5"/><text x="1616" y="34" font-size="30" textLength="126">AutoCon</text><circle cx="1782" cy="24" r="5"/><text x="1822" y="34" font-size="30" textLength="162">RenderATL</text><circle cx="2024" cy="24" r="5"/><text x="2064" y="34" font-size="30" textLength="396">DevOpsDays Kansas City</text><circle cx="2500" cy="24" r="5"/><text x="2540" y="34" font-size="30" textLength="288">AGNTCon + MCPCon</text><circle cx="2868" cy="24" r="5"/><text x="2908" y="34" font-size="30" textLength="396">DeveloperWeek New York</text><circle cx="3344" cy="24" r="5"/><text x="3384" y="34" font-size="30" textLength="162">KubeCrash</text><circle cx="3586" cy="24" r="5"/><text x="3626" y="34" font-size="30" textLength="234">AWS re:Invent</text><circle cx="3900" cy="24" r="5"/><text x="3940" y="34" font-size="30" textLength="432">AI Engineer World’s Fair</text><circle cx="4412" cy="24" r="5"/><text x="4452" y="34" font-size="30" textLength="540">WeAreDevelopers World Congress</text><circle cx="5032" cy="24" r="5"/><text x="5072" y="34" font-size="30" textLength="90">NANOG</text><circle cx="5202" cy="24" r="5"/><text x="5242" y="34" font-size="30" textLength="126">AutoCon</text><circle cx="5408" cy="24" r="5"/><text x="5448" y="34" font-size="30" textLength="162">RenderATL</text><circle cx="5650" cy="24" r="5"/><text x="5690" y="34" font-size="30" textLength="396">DevOpsDays Kansas City</text><circle cx="6126" cy="24" r="5"/><text x="6166" y="34" font-size="30" textLength="288">AGNTCon + MCPCon</text><circle cx="6494" cy="24" r="5"/><text x="6534" y="34" font-size="30" textLength="396">DeveloperWeek New York</text><circle cx="6970" cy="24" r="5"/><text x="7010" y="34" font-size="30" textLength="162">KubeCrash</text><circle cx="7212" cy="24" r="5"/></g></g></g>
+</svg>

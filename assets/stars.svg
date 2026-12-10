@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304" role="img" aria-labelledby="stars-title stars-desc">
+  <title id="stars-title">225 GitHub stars on 56 repos</title>
+  <desc id="stars-desc">A night sky with one dot for every star on my repos. The most starred: ping_script 28, mcp-obsidian-enhanced 21, network_whisperer 14, ccie-plan 14, claude-put-in-work 13, mcp_pdf_reader 13, nba-stats-mcp 11, writestat-mcp 9.</desc>
+
+  <!-- Drawn by scripts/update.py. Do not edit by hand, the next run overwrites it. -->
+
+  <style>
+    .sans { font-family: Montserrat, Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 10.5px; }
+    .fg { fill: #FAFAFA; }
+    .muted { fill: #9CA3AF; }
+    use { fill: #FAFAFA; }
+
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+    .rise { animation: rise .5s ease-out calc(.15s + var(--i, 0) * 110ms) both; }
+
+    /* Five twinkle speeds, and every star starts at its own point in the cycle. */
+    @keyframes twinkle { 50% { opacity: .25; } }
+    .t0 { animation: twinkle 2.3s ease-in-out calc(var(--d) * -1) infinite; }
+    .t1 { animation: twinkle 3.1s ease-in-out calc(var(--d) * -1) infinite; }
+    .t2 { animation: twinkle 4.3s ease-in-out calc(var(--d) * -1) infinite; }
+    .t3 { animation: twinkle 5.9s ease-in-out calc(var(--d) * -1) infinite; }
+    .t4 { animation: twinkle 7.1s ease-in-out calc(var(--d) * -1) infinite; }
+
+    .narrow { display: none; }
+    @media (max-width: 600px) {
+      .wide { display: none; }
+      .narrow { display: inline; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <defs>
+    <path id="star" d="M0-3.8L1-1 3.8 0 1 1 0 3.8-1 1-3.8 0-1-1z"/>
+    <path id="speck" opacity=".6" d="M0-2.4L.6-.6 2.4 0 .6.6 0 2.4-.6.6-2.4 0-.6-.6z"/>
+    <radialGradient id="haze">
+      <stop offset="0" stop-color="#EF4444" stop-opacity=".2"/><stop offset="1" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x=".5" y=".5" width="879" height="303" rx="13.5" fill="#0A0A0A" stroke="#2A2A2A"/>
+
+  <g><use href="#speck" class="t0" style="--d:4.4s" x="799.5" y="286.3"/><use href="#speck" class="t1" style="--d:0.5s" x="511.5" y="30.6"/><use href="#speck" class="t2" style="--d:1.5s" x="571.2" y="128.9"/><use href="#speck" class="t3" style="--d:3.5s" x="283.5" y="65.4"/><use href="#speck" class="t4" style="--d:4.2s" x="571.0" y="205.5"/><use href="#speck" class="t0" style="--d:3.6s" x="724.6" y="183.7"/><use href="#speck" class="t1" style="--d:1.0s" x="613.1" y="38.5"/><use href="#speck" class="t2" style="--d:3.7s" x="572.0" y="123.1"/><use href="#speck" class="t3" style="--d:2.2s" x="338.8" y="51.6"/><use href="#speck" class="t4" style="--d:1.7s" x="683.9" y="212.4"/><use href="#speck" class="t0" style="--d:1.9s" x="538.8" y="211.7"/><use href="#speck" class="t1" style="--d:3.1s" x="497.0" y="44.3"/><use href="#speck" class="t2" style="--d:2.9s" x="425.8" y="50.1"/><use href="#speck" class="t3" style="--d:2.6s" x="357.1" y="46.6"/><use href="#speck" class="t4" style="--d:2.6s" x="531.8" y="73.3"/><use href="#speck" class="t0" style="--d:2.0s" x="817.0" y="27.1"/><use href="#speck" class="t1" style="--d:2.6s" x="414.9" y="104.6"/><use href="#speck" class="t2" style="--d:5.9s" x="808.4" y="186.2"/><use href="#speck" class="t3" style="--d:6.0s" x="580.9" y="85.4"/><use href="#speck" class="t4" style="--d:5.8s" x="378.1" y="66.9"/><use href="#speck" class="t0" style="--d:0.8s" x="406.1" y="46.3"/><use href="#speck" class="t1" style="--d:3.5s" x="280.2" y="50.6"/><use href="#speck" class="t2" style="--d:5.3s" x="284.0" y="46.1"/><use href="#speck" class="t3" style="--d:1.3s" x="270.1" y="105.2"/><use href="#speck" class="t4" style="--d:3.4s" x="806.4" y="34.1"/><use href="#speck" class="t0" style="--d:2.6s" x="583.8" y="68.9"/><use href="#speck" class="t1" style="--d:2.9s" x="355.3" y="56.1"/><use href="#speck" class="t2" style="--d:0.6s" x="396.2" y="209.8"/><use href="#speck" class="t3" style="--d:0.7s" x="429.1" y="82.2"/><use href="#speck" class="t4" style="--d:5.3s" x="528.9" y="232.6"/><use href="#speck" class="t0" style="--d:5.3s" x="267.0" y="73.8"/><use href="#speck" class="t1" style="--d:4.5s" x="401.0" y="105.2"/><use href="#speck" class="t2" style="--d:4.4s" x="402.2" y="54.0"/><use href="#speck" class="t3" style="--d:4.9s" x="390.5" y="183.4"/><use href="#speck" class="t4" style="--d:0.3s" x="270.2" y="109.4"/><use href="#speck" class="t0" style="--d:1.3s" x="368.4" y="114.6"/><use href="#speck" class="t1" style="--d:1.4s" x="532.5" y="68.5"/><use href="#speck" class="t2" style="--d:4.6s" x="818.5" y="207.7"/><use href="#speck" class="t3" style="--d:5.9s" x="679.1" y="32.6"/><use href="#speck" class="t4" style="--d:0.5s" x="669.9" y="223.7"/><use href="#speck" class="t0" style="--d:2.1s" x="409.1" y="214.3"/><use href="#speck" class="t1" style="--d:5.1s" x="406.5" y="79.6"/><use href="#speck" class="t2" style="--d:1.6s" x="370.0" y="26.6"/><use href="#speck" class="t3" style="--d:2.1s" x="365.5" y="52.7"/><use href="#speck" class="t4" style="--d:4.1s" x="416.0" y="39.4"/><use href="#speck" class="t0" style="--d:4.2s" x="425.2" y="227.4"/><use href="#speck" class="t1" style="--d:5.8s" x="445.0" y="56.1"/><use href="#speck" class="t2" style="--d:1.5s" x="705.4" y="210.6"/><use href="#speck" class="t3" style="--d:1.9s" x="424.3" y="52.7"/><use href="#speck" class="t4" style="--d:3.4s" x="836.2" y="82.6"/><use href="#speck" class="t0" style="--d:4.8s" x="625.9" y="33.5"/><use href="#speck" class="t1" style="--d:0.9s" x="447.7" y="168.9"/><use href="#speck" class="t2" style="--d:4.1s" x="367.2" y="81.0"/><use href="#speck" class="t3" style="--d:6.0s" x="349.2" y="168.3"/><use href="#speck" class="t4" style="--d:3.7s" x="669.0" y="218.8"/><use href="#speck" class="t0" style="--d:3.2s" x="829.9" y="124.7"/><use href="#speck" class="t1" style="--d:5.0s" x="718.2" y="79.0"/><use href="#speck" class="t2" style="--d:2.2s" x="519.7" y="95.2"/><use href="#speck" class="t3" style="--d:1.2s" x="523.1" y="110.9"/><use href="#speck" class="t4" style="--d:2.3s" x="564.9" y="187.5"/><use href="#speck" class="t0" style="--d:2.7s" x="819.6" y="33.5"/><use href="#speck" class="t1" style="--d:1.7s" x="782.6" y="33.4"/><use href="#speck" class="t2" style="--d:0.1s" x="636.8" y="26.1"/><use href="#speck" class="t3" style="--d:3.5s" x="269.5" y="110.5"/><use href="#speck" class="t4" style="--d:5.1s" x="724.9" y="220.0"/><use href="#speck" class="t0" style="--d:3.1s" x="521.3" y="186.3"/><use href="#speck" class="t1" style="--d:1.8s" x="400.0" y="182.0"/><use href="#speck" class="t2" style="--d:3.0s" x="730.8" y="182.6"/><use href="#speck" class="t3" style="--d:2.0s" x="538.4" y="76.8"/><use href="#speck" class="t4" style="--d:4.4s" x="713.2" y="59.4"/><use href="#speck" class="t0" style="--d:2.5s" x="423.5" y="114.1"/><use href="#speck" class="t1" style="--d:5.4s" x="690.5" y="209.2"/><use href="#speck" class="t2" style="--d:2.4s" x="365.8" y="65.6"/><use href="#speck" class="t3" style="--d:1.6s" x="523.5" y="234.6"/><use href="#speck" class="t4" style="--d:0.5s" x="732.9" y="175.2"/><use href="#speck" class="t0" style="--d:1.2s" x="299.9" y="176.8"/><use href="#speck" class="t1" style="--d:0.1s" x="719.3" y="46.2"/><use href="#speck" class="t2" style="--d:4.3s" x="706.8" y="111.6"/><use href="#speck" class="t3" style="--d:1.0s" x="679.6" y="228.7"/><use href="#speck" class="t4" style="--d:1.0s" x="818.6" y="186.4"/><use href="#speck" class="t0" style="--d:4.7s" x="541.8" y="249.3"/><use href="#speck" class="t1" style="--d:0.3s" x="257.9" y="49.9"/><use href="#speck" class="t2" style="--d:1.0s" x="568.6" y="245.7"/><use href="#speck" class="t3" style="--d:3.5s" x="390.9" y="93.4"/><use href="#speck" class="t4" style="--d:4.4s" x="677.0" y="86.4"/><use href="#speck" class="t0" style="--d:4.4s" x="545.9" y="85.8"/><use href="#speck" class="t1" style="--d:2.4s" x="384.4" y="245.1"/><use href="#speck" class="t2" style="--d:3.3s" x="575.4" y="231.2"/><use href="#speck" class="t3" style="--d:1.8s" x="528.8" y="41.2"/><use href="#speck" class="t4" style="--d:5.7s" x="571.9" y="70.8"/><use href="#speck" class="t0" style="--d:2.1s" x="765.3" y="27.7"/><use href="#speck" class="t1" style="--d:1.9s" x="808.7" y="35.4"/><use href="#speck" class="t2" style="--d:3.6s" x="425.2" y="104.8"/><use href="#speck" class="t3" style="--d:1.3s" x="795.4" y="33.7"/><use href="#speck" class="t4" style="--d:0.6s" x="725.0" y="111.2"/><use href="#speck" class="t0" style="--d:2.4s" x="256.7" y="180.4"/><use href="#speck" class="t1" style="--d:4.8s" x="707.2" y="29.9"/><use href="#speck" class="t2" style="--d:5.3s" x="398.2" y="78.0"/><use href="#speck" class="t3" style="--d:4.0s" x="831.2" y="236.0"/><use href="#speck" class="t4" style="--d:2.8s" x="432.4" y="34.3"/><use href="#speck" class="t0" style="--d:5.6s" x="676.1" y="236.8"/><use href="#speck" class="t1" style="--d:0.2s" x="425.6" y="178.5"/></g>
+  
+    <g class="rise" style="--i:0">
+      <circle cx="325" cy="96" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:2.7s" x="329.8" y="96.0"/><use href="#star" class="t1" style="--d:5.9s" x="319.2" y="101.3"/><use href="#star" class="t2" style="--d:1.7s" x="325.9" y="86.0"/><use href="#star" class="t3" style="--d:3.1s" x="332.2" y="105.3"/><use href="#star" class="t4" style="--d:3.6s" x="311.9" y="93.7"/><use href="#star" class="t0" style="--d:4.8s" x="337.4" y="88.1"/><use href="#star" class="t1" style="--d:5.1s" x="320.9" y="111.4"/><use href="#star" class="t2" style="--d:1.0s" x="317.1" y="80.8"/><use href="#star" class="t3" style="--d:3.9s" x="342.1" y="102.2"/><use href="#star" class="t4" style="--d:3.3s" x="307.2" y="103.3"/><use href="#star" class="t0" style="--d:3.0s" x="333.6" y="77.7"/><use href="#star" class="t1" style="--d:5.2s" x="331.3" y="116.1"/><use href="#star" class="t2" style="--d:6.0s" x="306.0" y="85.0"/><use href="#star" class="t3" style="--d:4.9s" x="347.3" y="91.1"/><use href="#star" class="t4" style="--d:3.6s" x="311.4" y="115.4"/><use href="#star" class="t0" style="--d:1.6s" x="321.9" y="71.7"/><use href="#star" class="t1" style="--d:4.0s" x="344.3" y="112.3"/><use href="#star" class="t2" style="--d:1.4s" x="299.0" y="97.1"/><use href="#star" class="t3" style="--d:5.2s" x="344.0" y="77.1"/><use href="#star" class="t4" style="--d:5.3s" x="323.7" y="123.4"/><use href="#star" class="t0" style="--d:4.9s" x="307.0" y="74.4"/><use href="#star" class="t1" style="--d:5.7s" x="353.6" y="99.8"/><use href="#star" class="t2" style="--d:4.2s" x="300.8" y="112.8"/><use href="#star" class="t3" style="--d:4.8s" x="331.6" y="66.6"/><use href="#star" class="t4" style="--d:0.1s" x="340.3" y="122.7"/><use href="#star" class="t0" style="--d:4.2s" x="295.1" y="86.5"/><use href="#star" class="t1" style="--d:0.7s" x="354.0" y="82.6"/><use href="#star" class="t2" style="--d:1.4s" x="312.4" y="126.0"/>
+      <g class="wide">
+        <text class="sans fg" x="325" y="149" font-size="15" font-weight="700" text-anchor="middle">28</text>
+        <text class="mono muted" x="325" y="163" text-anchor="middle" textLength="69">ping_script</text>
+      </g>
+    </g>
+    <g class="rise" style="--i:1">
+      <circle cx="474.5" cy="96" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:0.7s" x="479.3" y="96.0"/><use href="#star" class="t1" style="--d:4.2s" x="468.7" y="101.3"/><use href="#star" class="t2" style="--d:6.0s" x="475.4" y="86.0"/><use href="#star" class="t3" style="--d:2.0s" x="481.7" y="105.3"/><use href="#star" class="t4" style="--d:1.8s" x="461.4" y="93.7"/><use href="#star" class="t0" style="--d:5.7s" x="486.9" y="88.1"/><use href="#star" class="t1" style="--d:5.0s" x="470.4" y="111.4"/><use href="#star" class="t2" style="--d:0.6s" x="466.6" y="80.8"/><use href="#star" class="t3" style="--d:1.2s" x="491.6" y="102.2"/><use href="#star" class="t4" style="--d:3.3s" x="456.7" y="103.3"/><use href="#star" class="t0" style="--d:1.5s" x="483.1" y="77.7"/><use href="#star" class="t1" style="--d:2.2s" x="480.8" y="116.1"/><use href="#star" class="t2" style="--d:5.9s" x="455.5" y="85.0"/><use href="#star" class="t3" style="--d:1.3s" x="496.8" y="91.1"/><use href="#star" class="t4" style="--d:5.0s" x="460.9" y="115.4"/><use href="#star" class="t0" style="--d:3.3s" x="471.4" y="71.7"/><use href="#star" class="t1" style="--d:3.7s" x="493.8" y="112.3"/><use href="#star" class="t2" style="--d:2.3s" x="448.5" y="97.1"/><use href="#star" class="t3" style="--d:4.5s" x="493.5" y="77.1"/><use href="#star" class="t4" style="--d:4.1s" x="473.2" y="123.4"/><use href="#star" class="t0" style="--d:5.0s" x="456.5" y="74.4"/>
+      <g class="wide">
+        <text class="sans fg" x="474.5" y="149" font-size="15" font-weight="700" text-anchor="middle">21</text>
+        <text class="mono muted" x="474.5" y="163" text-anchor="middle" textLength="132">mcp-obsidian-enhanced</text>
+      </g>
+    </g>
+    <g class="rise" style="--i:2">
+      <circle cx="624" cy="96" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:2.4s" x="628.8" y="96.0"/><use href="#star" class="t1" style="--d:0.1s" x="618.2" y="101.3"/><use href="#star" class="t2" style="--d:2.4s" x="624.9" y="86.0"/><use href="#star" class="t3" style="--d:3.6s" x="631.2" y="105.3"/><use href="#star" class="t4" style="--d:3.0s" x="610.9" y="93.7"/><use href="#star" class="t0" style="--d:5.3s" x="636.4" y="88.1"/><use href="#star" class="t1" style="--d:1.4s" x="619.9" y="111.4"/><use href="#star" class="t2" style="--d:2.3s" x="616.1" y="80.8"/><use href="#star" class="t3" style="--d:4.7s" x="641.1" y="102.2"/><use href="#star" class="t4" style="--d:4.7s" x="606.2" y="103.3"/><use href="#star" class="t0" style="--d:0.5s" x="632.6" y="77.7"/><use href="#star" class="t1" style="--d:0.4s" x="630.3" y="116.1"/><use href="#star" class="t2" style="--d:0.3s" x="605.0" y="85.0"/><use href="#star" class="t3" style="--d:2.4s" x="646.3" y="91.1"/>
+      <g class="wide">
+        <text class="sans fg" x="624" y="149" font-size="15" font-weight="700" text-anchor="middle">14</text>
+        <text class="mono muted" x="624" y="163" text-anchor="middle" textLength="107">network_whisperer</text>
+      </g>
+    </g>
+    <g class="rise" style="--i:3">
+      <circle cx="773.5" cy="96" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:2.1s" x="778.3" y="96.0"/><use href="#star" class="t1" style="--d:4.8s" x="767.7" y="101.3"/><use href="#star" class="t2" style="--d:2.7s" x="774.4" y="86.0"/><use href="#star" class="t3" style="--d:4.2s" x="780.7" y="105.3"/><use href="#star" class="t4" style="--d:4.2s" x="760.4" y="93.7"/><use href="#star" class="t0" style="--d:1.8s" x="785.9" y="88.1"/><use href="#star" class="t1" style="--d:1.6s" x="769.4" y="111.4"/><use href="#star" class="t2" style="--d:2.3s" x="765.6" y="80.8"/><use href="#star" class="t3" style="--d:0.7s" x="790.6" y="102.2"/><use href="#star" class="t4" style="--d:2.4s" x="755.7" y="103.3"/><use href="#star" class="t0" style="--d:0.2s" x="782.1" y="77.7"/><use href="#star" class="t1" style="--d:3.9s" x="779.8" y="116.1"/><use href="#star" class="t2" style="--d:1.9s" x="754.5" y="85.0"/><use href="#star" class="t3" style="--d:2.0s" x="795.8" y="91.1"/>
+      <g class="wide">
+        <text class="sans fg" x="773.5" y="149" font-size="15" font-weight="700" text-anchor="middle">14</text>
+        <text class="mono muted" x="773.5" y="163" text-anchor="middle" textLength="57">ccie-plan</text>
+      </g>
+    </g>
+    <g class="rise" style="--i:4">
+      <circle cx="325" cy="214" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:1.4s" x="329.8" y="214.0"/><use href="#star" class="t1" style="--d:3.1s" x="319.2" y="219.3"/><use href="#star" class="t2" style="--d:4.0s" x="325.9" y="204.0"/><use href="#star" class="t3" style="--d:5.2s" x="332.2" y="223.3"/><use href="#star" class="t4" style="--d:0.6s" x="311.9" y="211.7"/><use href="#star" class="t0" style="--d:2.3s" x="337.4" y="206.1"/><use href="#star" class="t1" style="--d:1.8s" x="320.9" y="229.4"/><use href="#star" class="t2" style="--d:2.3s" x="317.1" y="198.8"/><use href="#star" class="t3" style="--d:2.9s" x="342.1" y="220.2"/><use href="#star" class="t4" style="--d:1.3s" x="307.2" y="221.3"/><use href="#star" class="t0" style="--d:3.8s" x="333.6" y="195.7"/><use href="#star" class="t1" style="--d:2.2s" x="331.3" y="234.1"/><use href="#star" class="t2" style="--d:2.5s" x="306.0" y="203.0"/>
+      <g class="wide">
+        <text class="sans fg" x="325" y="267" font-size="15" font-weight="700" text-anchor="middle">13</text>
+        <text class="mono muted" x="325" y="281" text-anchor="middle" textLength="113">claude-put-in-work</text>
+      </g>
+    </g>
+    <g class="rise" style="--i:5">
+      <circle cx="474.5" cy="214" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:2.7s" x="479.3" y="214.0"/><use href="#star" class="t1" style="--d:0.7s" x="468.7" y="219.3"/><use href="#star" class="t2" style="--d:4.0s" x="475.4" y="204.0"/><use href="#star" class="t3" style="--d:0.3s" x="481.7" y="223.3"/><use href="#star" class="t4" style="--d:2.8s" x="461.4" y="211.7"/><use href="#star" class="t0" style="--d:0.2s" x="486.9" y="206.1"/><use href="#star" class="t1" style="--d:1.6s" x="470.4" y="229.4"/><use href="#star" class="t2" style="--d:0.5s" x="466.6" y="198.8"/><use href="#star" class="t3" style="--d:4.9s" x="491.6" y="220.2"/><use href="#star" class="t4" style="--d:5.1s" x="456.7" y="221.3"/><use href="#star" class="t0" style="--d:0.8s" x="483.1" y="195.7"/><use href="#star" class="t1" style="--d:2.9s" x="480.8" y="234.1"/><use href="#star" class="t2" style="--d:5.6s" x="455.5" y="203.0"/>
+      <g class="wide">
+        <text class="sans fg" x="474.5" y="267" font-size="15" font-weight="700" text-anchor="middle">13</text>
+        <text class="mono muted" x="474.5" y="281" text-anchor="middle" textLength="88">mcp_pdf_reader</text>
+      </g>
+    </g>
+    <g class="rise" style="--i:6">
+      <circle cx="624" cy="214" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:0.9s" x="628.8" y="214.0"/><use href="#star" class="t1" style="--d:5.2s" x="618.2" y="219.3"/><use href="#star" class="t2" style="--d:2.1s" x="624.9" y="204.0"/><use href="#star" class="t3" style="--d:1.0s" x="631.2" y="223.3"/><use href="#star" class="t4" style="--d:0.4s" x="610.9" y="211.7"/><use href="#star" class="t0" style="--d:3.9s" x="636.4" y="206.1"/><use href="#star" class="t1" style="--d:1.0s" x="619.9" y="229.4"/><use href="#star" class="t2" style="--d:3.8s" x="616.1" y="198.8"/><use href="#star" class="t3" style="--d:0.0s" x="641.1" y="220.2"/><use href="#star" class="t4" style="--d:2.2s" x="606.2" y="221.3"/><use href="#star" class="t0" style="--d:5.6s" x="632.6" y="195.7"/>
+      <g class="wide">
+        <text class="sans fg" x="624" y="267" font-size="15" font-weight="700" text-anchor="middle">11</text>
+        <text class="mono muted" x="624" y="281" text-anchor="middle" textLength="82">nba-stats-mcp</text>
+      </g>
+    </g>
+    <g class="rise" style="--i:7">
+      <circle cx="773.5" cy="214" r="46" fill="url(#haze)"/>
+      <use href="#star" class="t0" style="--d:2.2s" x="778.3" y="214.0"/><use href="#star" class="t1" style="--d:3.7s" x="767.7" y="219.3"/><use href="#star" class="t2" style="--d:0.6s" x="774.4" y="204.0"/><use href="#star" class="t3" style="--d:3.7s" x="780.7" y="223.3"/><use href="#star" class="t4" style="--d:4.9s" x="760.4" y="211.7"/><use href="#star" class="t0" style="--d:1.0s" x="785.9" y="206.1"/><use href="#star" class="t1" style="--d:5.6s" x="769.4" y="229.4"/><use href="#star" class="t2" style="--d:5.4s" x="765.6" y="198.8"/><use href="#star" class="t3" style="--d:2.8s" x="790.6" y="220.2"/>
+      <g class="wide">
+        <text class="sans fg" x="773.5" y="267" font-size="15" font-weight="700" text-anchor="middle">9</text>
+        <text class="mono muted" x="773.5" y="281" text-anchor="middle" textLength="82">writestat-mcp</text>
+      </g>
+    </g>
+
+  <g class="wide">
+    <text class="sans muted" x="32" y="42" font-size="12" font-weight="700" letter-spacing="2.4">STARS ON MY REPOS</text>
+    <text class="sans fg rise" x="32" y="152" font-size="46" font-weight="700" letter-spacing="-1">225</text>
+    <text class="sans muted" x="34" y="177" font-size="14">GitHub stars</text>
+    <text class="sans muted" x="34" y="195" font-size="11">on 56 repos</text>
+    <text class="sans muted" x="32" y="276" font-size="11">One dot is one star.</text>
+    <text class="sans muted" x="32" y="291" font-size="11">102 more on 48 other repos</text>
+  </g>
+
+  <g class="narrow">
+    <text class="sans muted" x="32" y="50" font-size="24" font-weight="700" letter-spacing="4.5">STARS</text>
+    <text class="sans fg" x="32" y="170" font-size="84" font-weight="700" letter-spacing="-2">225</text>
+    <text class="sans muted" x="34" y="212" font-size="27">GitHub stars</text>
+    <text class="sans muted" x="34" y="248" font-size="27">56 repos</text>
+  </g>
+</svg>

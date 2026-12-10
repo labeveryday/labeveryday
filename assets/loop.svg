@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 312" width="880" height="312" role="img" aria-labelledby="loop-title loop-desc">
+  <title id="loop-title">The agent loop</title>
+  <desc id="loop-desc">A looping diagram. A prompt goes from you to the agent. The agent asks the model, vLLM on a dedicated GPU, which picks a tool. The agent calls the tool, an MCP server, and gets real data back. The model writes the answer and the agent returns it to you.</desc>
+
+  <!--
+    One loop is 12 seconds. The red packet is eight small groups, one per trip,
+    each moved along its connector with animateMotion. A box lights up while it works,
+    and the headline says what is happening. No scripts, no external files.
+  -->
+
+  <style>
+    .sans { font-family: Montserrat, Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 12px; }
+    .fg { fill: #FAFAFA; }
+    .muted { fill: #9CA3AF; }
+    .box { fill: #111111; stroke: #2A2A2A; stroke-width: 1.5; }
+    .wire { fill: none; stroke: #3A3A3A; stroke-width: 1.5; stroke-linejoin: round; }
+    .work circle { fill: #EF4444; animation: blink .9s ease-in-out calc(var(--n) * .15s) infinite; }
+    @keyframes blink { 50% { opacity: .2; } }
+
+    @keyframes box-you { 0.00%, 4.17% { stroke: #EF4444; fill: #1C1010; } 6.25% { stroke: #2A2A2A; fill: #111111; } 96.50% { stroke: #2A2A2A; fill: #111111; } 97.50%, 100.00% { stroke: #EF4444; fill: #1C1010; } }
+    @keyframes work-you { 0.00%, 4.17% { opacity: 1; } 6.25% { opacity: 0; } 96.50% { opacity: 0; } 97.50%, 100.00% { opacity: 1; } }
+    .you .box { animation: box-you 12s linear infinite; }
+    .you .work { animation: work-you 12s linear infinite; }
+    @keyframes box-agent { 0% { stroke: #2A2A2A; fill: #111111; } 10.67% { stroke: #2A2A2A; fill: #111111; } 11.67%, 15.83% { stroke: #EF4444; fill: #1C1010; } 17.92% { stroke: #2A2A2A; fill: #111111; } 37.33% { stroke: #2A2A2A; fill: #111111; } 38.33%, 40.83% { stroke: #EF4444; fill: #1C1010; } 42.92% { stroke: #2A2A2A; fill: #111111; } 61.50% { stroke: #2A2A2A; fill: #111111; } 62.50%, 65.00% { stroke: #EF4444; fill: #1C1010; } 67.08% { stroke: #2A2A2A; fill: #111111; } 86.50% { stroke: #2A2A2A; fill: #111111; } 87.50%, 90.00% { stroke: #EF4444; fill: #1C1010; } 92.08% { stroke: #2A2A2A; fill: #111111; } 100% { stroke: #2A2A2A; fill: #111111; } }
+    @keyframes work-agent { 0% { opacity: 0; } 10.67% { opacity: 0; } 11.67%, 15.83% { opacity: 1; } 17.92% { opacity: 0; } 37.33% { opacity: 0; } 38.33%, 40.83% { opacity: 1; } 42.92% { opacity: 0; } 61.50% { opacity: 0; } 62.50%, 65.00% { opacity: 1; } 67.08% { opacity: 0; } 86.50% { opacity: 0; } 87.50%, 90.00% { opacity: 1; } 92.08% { opacity: 0; } 100% { opacity: 0; } }
+    .agent .box { animation: box-agent 12s linear infinite; }
+    .agent .work { animation: work-agent 12s linear infinite; }
+    @keyframes box-model { 0% { stroke: #2A2A2A; fill: #111111; } 22.33% { stroke: #2A2A2A; fill: #111111; } 23.33%, 30.83% { stroke: #EF4444; fill: #1C1010; } 32.92% { stroke: #2A2A2A; fill: #111111; } 71.50% { stroke: #2A2A2A; fill: #111111; } 72.50%, 80.00% { stroke: #EF4444; fill: #1C1010; } 82.08% { stroke: #2A2A2A; fill: #111111; } 100% { stroke: #2A2A2A; fill: #111111; } }
+    @keyframes work-model { 0% { opacity: 0; } 22.33% { opacity: 0; } 23.33%, 30.83% { opacity: 1; } 32.92% { opacity: 0; } 71.50% { opacity: 0; } 72.50%, 80.00% { opacity: 1; } 82.08% { opacity: 0; } 100% { opacity: 0; } }
+    .model .box { animation: box-model 12s linear infinite; }
+    .model .work { animation: work-model 12s linear infinite; }
+    @keyframes box-tools { 0% { stroke: #2A2A2A; fill: #111111; } 47.33% { stroke: #2A2A2A; fill: #111111; } 48.33%, 55.00% { stroke: #EF4444; fill: #1C1010; } 57.08% { stroke: #2A2A2A; fill: #111111; } 100% { stroke: #2A2A2A; fill: #111111; } }
+    @keyframes work-tools { 0% { opacity: 0; } 47.33% { opacity: 0; } 48.33%, 55.00% { opacity: 1; } 57.08% { opacity: 0; } 100% { opacity: 0; } }
+    .tools .box { animation: box-tools 12s linear infinite; }
+    .tools .work { animation: work-tools 12s linear infinite; }
+    @keyframes step-1 { 0% { opacity: 0; } 0.00% { opacity: 0; } 1.67%, 14.17% { opacity: 1; } 15.83% { opacity: 0; } 100% { opacity: 0; } }
+    .step-1 { opacity: 0; animation: step-1 12s linear infinite; }
+    @keyframes step-2 { 0% { opacity: 0; } 15.83% { opacity: 0; } 17.50%, 39.17% { opacity: 1; } 40.83% { opacity: 0; } 100% { opacity: 0; } }
+    .step-2 { opacity: 0; animation: step-2 12s linear infinite; }
+    @keyframes step-3 { 0% { opacity: 0; } 40.83% { opacity: 0; } 42.50%, 63.33% { opacity: 1; } 65.00% { opacity: 0; } 100% { opacity: 0; } }
+    .step-3 { opacity: 0; animation: step-3 12s linear infinite; }
+    @keyframes step-4 { 0% { opacity: 0; } 65.00% { opacity: 0; } 66.67%, 88.33% { opacity: 1; } 90.00% { opacity: 0; } 100% { opacity: 0; } }
+    .step-4 { opacity: 0; animation: step-4 12s linear infinite; }
+    @keyframes step-5 { 0% { opacity: 0; } 90.00% { opacity: 0; } 91.67%, 98.33% { opacity: 1; } 100.00% { opacity: 0; } 100% { opacity: 0; } }
+    .step-5 { opacity: 0; animation: step-5 12s linear infinite; }
+
+    .still { display: none; }
+    .narrow { display: none; }
+    @media (max-width: 600px) {
+      .wide { display: none; }
+      .narrow { display: inline; }
+      .packet circle { transform: scale(1.9); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .packet, .work, [class*="step-"] { display: none; }
+      .still { display: inline; }
+    }
+  </style>
+
+  <rect x=".5" y=".5" width="879" height="311" rx="13.5" fill="#0A0A0A" stroke="#2A2A2A"/>
+
+  <g class="wide">
+    <text class="sans muted" x="32" y="42" font-size="12" font-weight="700" letter-spacing="2.4">THE AGENT LOOP</text>
+    <circle cx="792" cy="38" r="3.5" fill="#2A2A2A"/><circle class="step-1" cx="792" cy="38" r="3.5" fill="#EF4444"/><circle cx="806" cy="38" r="3.5" fill="#2A2A2A"/><circle class="step-2" cx="806" cy="38" r="3.5" fill="#EF4444"/><circle cx="820" cy="38" r="3.5" fill="#2A2A2A"/><circle class="step-3" cx="820" cy="38" r="3.5" fill="#EF4444"/><circle cx="834" cy="38" r="3.5" fill="#2A2A2A"/><circle class="step-4" cx="834" cy="38" r="3.5" fill="#EF4444"/><circle cx="848" cy="38" r="3.5" fill="#2A2A2A"/><circle class="step-5" cx="848" cy="38" r="3.5" fill="#EF4444"/>
+    <text class="sans fg step-1" x="32" y="88" font-size="22" font-weight="700">A prompt comes in.</text>
+    <text class="sans fg step-2" x="32" y="88" font-size="22" font-weight="700">The model picks a tool.</text>
+    <text class="sans fg step-3" x="32" y="88" font-size="22" font-weight="700">The tool runs and returns real data.</text>
+    <text class="sans fg step-4" x="32" y="88" font-size="22" font-weight="700">The model writes the answer.</text>
+    <text class="sans fg step-5" x="32" y="88" font-size="22" font-weight="700">The answer goes back to you.</text>
+    <text class="sans fg still" x="32" y="88" font-size="18" font-weight="700">Prompt in. The model picks a tool. The tool runs. The model answers.</text>
+  </g>
+  <g class="narrow">
+    <text class="sans muted" x="32" y="52" font-size="24" font-weight="700" letter-spacing="4.5">THE AGENT LOOP</text>
+    <text class="sans fg step-1" x="32" y="102" font-size="30" font-weight="700">A prompt comes in.</text>
+    <text class="sans fg step-2" x="32" y="102" font-size="30" font-weight="700">The model picks a tool.</text>
+    <text class="sans fg step-3" x="32" y="102" font-size="30" font-weight="700">The tool runs and returns real data.</text>
+    <text class="sans fg step-4" x="32" y="102" font-size="30" font-weight="700">The model writes the answer.</text>
+    <text class="sans fg step-5" x="32" y="102" font-size="30" font-weight="700">The answer goes back to you.</text>
+  </g>
+
+  <path class="wire" d="M156 184H306"/>
+  <path class="wire" d="M502 162H569V126H636"/>
+  <path class="wire" d="M502 206H569V242H636"/>
+
+  <g class="you">
+    <rect class="box" x="32" y="150" width="124" height="68" rx="10"/>
+    <g class="work" opacity="0"><circle cx="122" cy="167" r="2.2" style="--n:0"/><circle cx="131" cy="167" r="2.2" style="--n:1"/><circle cx="140" cy="167" r="2.2" style="--n:2"/></g>
+    <text class="sans fg wide" x="94" y="181" font-size="17" font-weight="700" text-anchor="middle">You</text>
+    <text class="mono muted wide" x="94" y="201" text-anchor="middle">a prompt</text>
+    <text class="sans fg narrow" x="94" y="195" font-size="30" font-weight="700" text-anchor="middle">You</text>
+  </g>
+  <g class="agent">
+    <rect class="box" x="306" y="130" width="196" height="108" rx="10"/>
+    <g class="work" opacity="0"><circle cx="468" cy="147" r="2.2" style="--n:0"/><circle cx="477" cy="147" r="2.2" style="--n:1"/><circle cx="486" cy="147" r="2.2" style="--n:2"/></g>
+    <text class="sans fg wide" x="404" y="181" font-size="17" font-weight="700" text-anchor="middle">Agent</text>
+    <text class="mono muted wide" x="404" y="201" text-anchor="middle">Strands or FreeAgent SDK</text>
+    <text class="sans fg narrow" x="404" y="195" font-size="30" font-weight="700" text-anchor="middle">Agent</text>
+  </g>
+  <g class="model">
+    <rect class="box" x="636" y="86" width="212" height="80" rx="10"/>
+    <g class="work" opacity="0"><circle cx="814" cy="103" r="2.2" style="--n:0"/><circle cx="823" cy="103" r="2.2" style="--n:1"/><circle cx="832" cy="103" r="2.2" style="--n:2"/></g>
+    <text class="sans fg wide" x="742" y="123" font-size="17" font-weight="700" text-anchor="middle">Model</text>
+    <text class="mono muted wide" x="742" y="143" text-anchor="middle">vLLM on a dedicated GPU</text>
+    <text class="sans fg narrow" x="742" y="137" font-size="30" font-weight="700" text-anchor="middle">Model</text>
+  </g>
+  <g class="tools">
+    <rect class="box" x="636" y="202" width="212" height="80" rx="10"/>
+    <g class="work" opacity="0"><circle cx="814" cy="219" r="2.2" style="--n:0"/><circle cx="823" cy="219" r="2.2" style="--n:1"/><circle cx="832" cy="219" r="2.2" style="--n:2"/></g>
+    <text class="sans fg wide" x="742" y="239" font-size="17" font-weight="700" text-anchor="middle">Tools</text>
+    <text class="mono muted wide" x="742" y="259" text-anchor="middle">MCP servers</text>
+    <text class="sans fg narrow" x="742" y="253" font-size="30" font-weight="700" text-anchor="middle">Tools</text>
+  </g>
+
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.0417;0.1167;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M156 184H306"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0417;0.1167"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.1583;0.2333;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M502 162H569V126H636"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1583;0.2333"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.3083;0.3833;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M636 126H569V162H502"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3083;0.3833"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.4083;0.4833;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M502 206H569V242H636"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4083;0.4833"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.5500;0.6250;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M636 242H569V206H502"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5500;0.6250"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.6500;0.7250;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M502 162H569V126H636"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6500;0.7250"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.8000;0.8750;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M636 126H569V162H502"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.8000;0.8750"/>
+  </g>
+  <g class="packet" opacity="0">
+    <circle r="10" fill="#EF4444" opacity=".22"/><circle r="4.5" fill="#EF4444"/>
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;0.9000;0.9750;1" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1" path="M306 184H156"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.9000;0.9750"/>
+  </g>
+</svg>
