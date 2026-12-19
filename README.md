@@ -32,7 +32,7 @@ Every agent runs this loop. The model picks a tool and the agent runs it. The mo
 One square is one talk, video, or post, in the month it shipped.
 
 <!-- STARS:START -->
-<p><img src="assets/stars.svg" width="100%" alt="225 GitHub stars on 56 repos. Most starred: ping_script 28, mcp-obsidian-enhanced 21, network_whisperer 14, ccie-plan 14, claude-put-in-work 13, mcp_pdf_reader 13, nba-stats-mcp 11, writestat-mcp 9."></p>
+<p><img src="assets/stars.svg" width="100%" alt="226 GitHub stars on 56 repos. Most starred: ping_script 28, mcp-obsidian-enhanced 21, network_whisperer 14, ccie-plan 14, claude-put-in-work 13, mcp_pdf_reader 13, nba-stats-mcp 11, writestat-mcp 9."></p>
 
 [ping\_script](https://github.com/labeveryday/ping_script) · [mcp-obsidian-enhanced](https://github.com/labeveryday/mcp-obsidian-enhanced) · [network\_whisperer](https://github.com/labeveryday/network_whisperer) · [ccie-plan](https://github.com/labeveryday/ccie-plan) · [claude-put-in-work](https://github.com/labeveryday/claude-put-in-work) · [mcp\_pdf\_reader](https://github.com/labeveryday/mcp_pdf_reader) · [nba-stats-mcp](https://github.com/labeveryday/nba-stats-mcp) · [writestat-mcp](https://github.com/labeveryday/writestat-mcp)
 <!-- STARS:END -->
