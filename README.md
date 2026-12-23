@@ -26,7 +26,7 @@ Every agent runs this loop. The model picks a tool and the agent runs it. The mo
 ## Tracking what I ship
 
 <!-- SHIPPED:START -->
-<p><img src="assets/shipped.svg" width="100%" alt="Shipped in the last 12 months: 15 talks, 17 videos, 2 posts."></p>
+<p><img src="assets/shipped.svg" width="100%" alt="Shipped in the last 12 months: 15 talks, 18 videos, 2 posts."></p>
 <!-- SHIPPED:END -->
 
 One square is one talk, video, or post, in the month it shipped.
@@ -43,14 +43,14 @@ One dot is one star. The eight clusters are my most starred repos.
 
 <!-- VIDEOS:START -->
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=cTOwF5mcsws"><img src="https://i.ytimg.com/vi/cTOwF5mcsws/mqdefault.jpg" width="32%" alt="Run AI Coding Agents on a Server You Control"></a>
+  <a href="https://www.youtube.com/watch?v=BZlsdoq75R8"><img src="https://i.ytimg.com/vi/BZlsdoq75R8/mqdefault.jpg" width="32%" alt="Stuck in Tech and Scared of Layoffs? Start Here"></a>
+  <a href="https://www.youtube.com/watch?v=cTOwF5mcsws"><img src="https://i.ytimg.com/vi/cTOwF5mcsws/mqdefault.jpg" width="32%" alt="I Gave My AI Coding Agent Its Own Computer"></a>
   <a href="https://www.youtube.com/watch?v=cu1lpd1fJ9c"><img src="https://i.ytimg.com/vi/cu1lpd1fJ9c/mqdefault.jpg" width="32%" alt="If You&#x27;re in Tech, WATCH THIS Before 2027"></a>
-  <a href="https://www.youtube.com/watch?v=XTsUTEMGfJo"><img src="https://i.ytimg.com/vi/XTsUTEMGfJo/mqdefault.jpg" width="32%" alt="There are some things AI can’t do"></a>
 </p>
 
-- [Run AI Coding Agents on a Server You Control](https://www.youtube.com/watch?v=cTOwF5mcsws) <sub>Dec 21, 2026</sub>
+- [Stuck in Tech and Scared of Layoffs? Start Here](https://www.youtube.com/watch?v=BZlsdoq75R8) <sub>Dec 22, 2026</sub>
+- [I Gave My AI Coding Agent Its Own Computer](https://www.youtube.com/watch?v=cTOwF5mcsws) <sub>Dec 21, 2026</sub>
 - [If You're in Tech, WATCH THIS Before 2027](https://www.youtube.com/watch?v=cu1lpd1fJ9c) <sub>Dec 20, 2026</sub>
-- [There are some things AI can’t do](https://www.youtube.com/watch?v=XTsUTEMGfJo) <sub>Oct 22, 2026</sub>
 <!-- VIDEOS:END -->
 
 More on [YouTube](https://www.youtube.com/@LabEveryday).
