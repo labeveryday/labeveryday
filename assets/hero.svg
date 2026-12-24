@@ -187,7 +187,7 @@
       <text class="mono muted name" x="58" y="408" textLength="144">youtube.latest()</text>
       <g class="done">
         <path class="line" d="M35 403l3.5 3.5 6.5-7.5"/>
-        <text id="latest-video" class="mono fg" x="229" y="408" textLength="423">Stuck in Tech and Scared of Layoffs? Start Here</text>
+        <text id="latest-video" class="mono fg" x="229" y="408" textLength="171">Just Learn AI, Bro.</text>
         <g class="live"><circle class="red" cx="810" cy="403" r="3.5"/><text class="sans muted" x="820" y="407" font-size="12">live</text></g>
       </g>
     </g>
