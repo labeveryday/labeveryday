@@ -26,13 +26,13 @@ Every agent runs this loop. The model picks a tool and the agent runs it. The mo
 ## Tracking what I ship
 
 <!-- SHIPPED:START -->
-<p><img src="assets/shipped.svg" width="100%" alt="Shipped in the last 12 months: 15 talks, 20 videos, 2 posts."></p>
+<p><img src="assets/shipped.svg" width="100%" alt="Shipped in the last 12 months: 15 talks, 21 videos, 2 posts."></p>
 <!-- SHIPPED:END -->
 
 One square is one talk, video, or post, in the month it shipped.
 
 <!-- STARS:START -->
-<p><img src="assets/stars.svg" width="100%" alt="226 GitHub stars on 56 repos. Most starred: ping_script 28, mcp-obsidian-enhanced 21, network_whisperer 14, ccie-plan 14, claude-put-in-work 13, mcp_pdf_reader 13, nba-stats-mcp 11, writestat-mcp 9."></p>
+<p><img src="assets/stars.svg" width="100%" alt="228 GitHub stars on 57 repos. Most starred: ping_script 28, mcp-obsidian-enhanced 21, network_whisperer 14, ccie-plan 14, claude-put-in-work 13, mcp_pdf_reader 13, nba-stats-mcp 11, writestat-mcp 9."></p>
 
 [ping\_script](https://github.com/labeveryday/ping_script) · [mcp-obsidian-enhanced](https://github.com/labeveryday/mcp-obsidian-enhanced) · [network\_whisperer](https://github.com/labeveryday/network_whisperer) · [ccie-plan](https://github.com/labeveryday/ccie-plan) · [claude-put-in-work](https://github.com/labeveryday/claude-put-in-work) · [mcp\_pdf\_reader](https://github.com/labeveryday/mcp_pdf_reader) · [nba-stats-mcp](https://github.com/labeveryday/nba-stats-mcp) · [writestat-mcp](https://github.com/labeveryday/writestat-mcp)
 <!-- STARS:END -->
@@ -43,14 +43,14 @@ One dot is one star. The eight clusters are my most starred repos.
 
 <!-- VIDEOS:START -->
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=le27H1FQdTw"><img src="https://i.ytimg.com/vi/le27H1FQdTw/mqdefault.jpg" width="32%" alt="Is Local AI Worth It in 2027?"></a>
   <a href="https://www.youtube.com/watch?v=Rbo2FjLVebI"><img src="https://i.ytimg.com/vi/Rbo2FjLVebI/mqdefault.jpg" width="32%" alt="AI Can Write the Code. So What&#x27;s Left for You?"></a>
   <a href="https://www.youtube.com/watch?v=YvsEb3ojFRc"><img src="https://i.ytimg.com/vi/YvsEb3ojFRc/mqdefault.jpg" width="32%" alt="Just Learn AI, Bro."></a>
-  <a href="https://www.youtube.com/watch?v=BZlsdoq75R8"><img src="https://i.ytimg.com/vi/BZlsdoq75R8/mqdefault.jpg" width="32%" alt="Stuck in Tech and Scared of Layoffs? Start Here"></a>
 </p>
 
+- [Is Local AI Worth It in 2027?](https://www.youtube.com/watch?v=le27H1FQdTw) <sub>Dec 31, 2026</sub>
 - [AI Can Write the Code. So What's Left for You?](https://www.youtube.com/watch?v=Rbo2FjLVebI) <sub>Dec 29, 2026</sub>
 - [Just Learn AI, Bro.](https://www.youtube.com/watch?v=YvsEb3ojFRc) <sub>Dec 24, 2026</sub>
-- [Stuck in Tech and Scared of Layoffs? Start Here](https://www.youtube.com/watch?v=BZlsdoq75R8) <sub>Dec 22, 2026</sub>
 <!-- VIDEOS:END -->
 
 More on [YouTube](https://www.youtube.com/@LabEveryday).
