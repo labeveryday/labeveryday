@@ -26,7 +26,7 @@ Every agent runs this loop. The model picks a tool and the agent runs it. The mo
 ## Tracking what I ship
 
 <!-- SHIPPED:START -->
-<p><img src="assets/shipped.svg" width="100%" alt="Shipped in the last 12 months: 15 talks, 21 videos, 2 posts."></p>
+<p><img src="assets/shipped.svg" width="100%" alt="Shipped in the last 12 months: 15 talks, 22 videos, 2 posts."></p>
 <!-- SHIPPED:END -->
 
 One square is one talk, video, or post, in the month it shipped.
@@ -43,14 +43,14 @@ One dot is one star. The eight clusters are my most starred repos.
 
 <!-- VIDEOS:START -->
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=jM-HAdyNwkc"><img src="https://i.ytimg.com/vi/jM-HAdyNwkc/mqdefault.jpg" width="32%" alt="Over 35 and Want a Career in Tech? Watch This"></a>
   <a href="https://www.youtube.com/watch?v=le27H1FQdTw"><img src="https://i.ytimg.com/vi/le27H1FQdTw/mqdefault.jpg" width="32%" alt="Is Local AI Worth It in 2027?"></a>
   <a href="https://www.youtube.com/watch?v=Rbo2FjLVebI"><img src="https://i.ytimg.com/vi/Rbo2FjLVebI/mqdefault.jpg" width="32%" alt="AI Can Write the Code. So What&#x27;s Left for You?"></a>
-  <a href="https://www.youtube.com/watch?v=YvsEb3ojFRc"><img src="https://i.ytimg.com/vi/YvsEb3ojFRc/mqdefault.jpg" width="32%" alt="Just Learn AI, Bro."></a>
 </p>
 
+- [Over 35 and Want a Career in Tech? Watch This](https://www.youtube.com/watch?v=jM-HAdyNwkc) <sub>Jan 1, 2027</sub>
 - [Is Local AI Worth It in 2027?](https://www.youtube.com/watch?v=le27H1FQdTw) <sub>Dec 31, 2026</sub>
 - [AI Can Write the Code. So What's Left for You?](https://www.youtube.com/watch?v=Rbo2FjLVebI) <sub>Dec 29, 2026</sub>
-- [Just Learn AI, Bro.](https://www.youtube.com/watch?v=YvsEb3ojFRc) <sub>Dec 24, 2026</sub>
 <!-- VIDEOS:END -->
 
 More on [YouTube](https://www.youtube.com/@LabEveryday).
